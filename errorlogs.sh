@@ -5,7 +5,9 @@
 #task 2: this will count the info-logs, eror-log,warn-logs
 #task 3: print the error logs
 
+
 #!/bin/bash
+
 
 check_file()
 {
